@@ -1,0 +1,38 @@
+{
+  "name": "cordova-plugin-remote-injection",
+  "version": "1.0.0",
+  "description": "Injects Cordova into remote sites with modern iOS compatibility",
+  "cordova": {
+    "id": "cordova-plugin-remote-injection",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TruckMovers/cordova-plugin-remote-injection"
+  },
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova-android",
+    "cordova-ios",
+    "remote",
+    "injection",
+    "wkwebview"
+  ],
+  "author": "Brad Reynolds",
+  "license": "Apache-2.0",
+  "engines": {
+    "cordovaDependencies": {
+      "6.0.0": {
+        "cordova": ">=6.0.0",
+        "cordova-ios": ">=4.0.0"
+      },
+      "10.0.0": {
+        "cordova": ">=10.0.0",
+        "cordova-ios": ">=6.0.0"
+      }
+    }
+  }
+}
